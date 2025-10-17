@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0"
+            styleClass="background"
+            stylesheets="@/com/moodify/moodify.css"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.moodify.controller.MoodifyController">
+    <children>
+        <VBox alignment="TOP_CENTER" prefHeight="572.0" prefWidth="772.0"
+              AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="14.0"
+              AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="14.0">
+            <children>
+                <HBox alignment="CENTER" prefHeight="40.0" prefWidth="200.0" spacing="10.0">
+                    <children>
+                        <Button fx:id="happyButton" mnemonicParsing="false" onAction="#handleHappyButton" text="Happy" />
+                        <Button fx:id="sadButton" mnemonicParsing="false" onAction="#handleSadButton" text="Sad" />
+                        <Button fx:id="calmButton" mnemonicParsing="false" onAction="#handleCalmButton" text="Calm" />
+                        <Button fx:id="energeticButton" mnemonicParsing="false" onAction="#handleEnergeticButton" text="Energetic" />
+                        <Button fx:id="romanticButton" mnemonicParsing="false" onAction="#handleRomanticButton" text="Romantic" />
+                    </children>
+                    <VBox.margin>
+                        <Insets bottom="10.0" top="10.0" />
+                    </VBox.margin>
+                </HBox>
+
+                <ImageView fx:id="uploadedImageView" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                    <VBox.margin>
+                        <Insets bottom="10.0" />
+                    </VBox.margin>
+                </ImageView>
+
+                <Label fx:id="moodLabel" alignment="CENTER" prefHeight="30.0" prefWidth="772.0" text="Select a mood or upload an image." />
+
+                <ListView fx:id="songList" prefHeight="400.0" prefWidth="772.0" VBox.vgrow="ALWAYS" />
+
+                <HBox alignment="CENTER" prefHeight="40.0" prefWidth="200.0" spacing="10.0">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                    <children>
+                        <Button fx:id="playPauseButton" mnemonicParsing="false" onAction="#handlePlayPauseButton" text="Play" />
+                        <Button mnemonicParsing="false" onAction="#handleStopButton" text="Stop" />
+                        <Button mnemonicParsing="false" onAction="#onUploadImage" text="Upload Image" />
+                        <Button mnemonicParsing="false" onAction="#onShowSongs" text="Show Songs" />
+                        <Button mnemonicParsing="false" onAction="#onDebugPath" text="Debug Path" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

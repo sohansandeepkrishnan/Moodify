@@ -1,0 +1,102 @@
+/* moodify.css */
+
+/* Define global colors and fonts */
+.root {
+    -primary-color: #1DB954; /* Spotify Green */
+    -secondary-color: #282828; /* Dark Gray Background */
+    -background-color: #121212; /* Black-ish */
+    -text-color: #FFFFFF;
+    -focus-color: #4CAF50; /* A slightly brighter green for focus */
+}
+
+/* Background for the main AnchorPane/VBox */
+.background {
+    -fx-background-color: -background-color;
+}
+
+/* --- Label and Text Styles --- */
+
+.label {
+    -fx-text-fill: -text-color;
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial", sans-serif;
+}
+
+#moodLabel {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -primary-color;
+    -fx-padding: 5px 0 5px 0;
+}
+
+/* --- Button Styles --- */
+
+.button {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: -text-color;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 20; /* Rounded corners */
+    -fx-cursor: hand;
+    -fx-border-color: -secondary-color;
+    -fx-border-radius: 20;
+}
+
+.button:hover {
+    -fx-background-color: #404040; /* Slightly lighter gray on hover */
+}
+
+.button:pressed {
+    -fx-background-color: -primary-color;
+    -fx-text-fill: -background-color;
+}
+
+/* Style for the mood selection buttons specifically */
+.h-box .button {
+    -fx-min-width: 80px;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+}
+
+
+/* --- ListView Styles --- */
+
+.list-view {
+    -fx-background-color: -secondary-color;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+}
+
+/* Individual cell styling */
+.list-cell {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: -text-color;
+    -fx-padding: 10px 15px;
+    -fx-font-size: 14px;
+}
+
+/* Hover effect for list cells */
+.list-cell:filled:hover {
+    -fx-background-color: #353535;
+}
+
+/* Selected cell styling */
+.list-cell:filled:selected {
+    -fx-background-color: -primary-color;
+    -fx-text-fill: -background-color;
+    -fx-font-weight: bold;
+}
+
+/* Scroll bar styling (optional but improves aesthetics) */
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #555555;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: -secondary-color;
+    -fx-background-insets: 0;
+}
